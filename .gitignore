@@ -1,0 +1,16 @@
+# Challenge data is not distributed
+data/*
+!data/.gitkeep
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Challenge documents and deck stay out of the repo
+*.pdf
+
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
