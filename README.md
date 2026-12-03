@@ -73,5 +73,3 @@ In a team of four, we built a model that values a property as of a given date. T
 ---
 
 **Team:** Flying Vietnamese: Dat Thai, Giang Nguyen, Ky Anh Le, Trung Nguyen
-
-**Note:** not affiliated with or endorsed by ING. No data is included: the main-task data belongs to the organisers, and the Warsaw data comes from [Kaggle](https://www.kaggle.com/datasets/dawidcegielski/house-prices-in-poland).
